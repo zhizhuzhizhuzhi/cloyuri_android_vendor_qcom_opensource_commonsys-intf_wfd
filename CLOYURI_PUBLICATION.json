@@ -1,0 +1,8 @@
+{
+  "path": "vendor/qcom/opensource/commonsys-intf/wfd",
+  "repository": "cloyuri_android_vendor_qcom_opensource_commonsys-intf_wfd",
+  "source_revision": "24ea274b2cf3a082c7ea4ad4b65f5ecd10cd5d2e",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
